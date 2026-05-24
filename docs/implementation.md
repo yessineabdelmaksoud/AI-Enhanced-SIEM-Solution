@@ -2,6 +2,14 @@
 
 Ce document décrit l'architecture et l'implémentation du projet AI-Enhanced SIEM (Security Information and Event Management).
 
+## 0. Étapes d'implémentation (1 à 6)
+
+- Étapes 1-2 : préparation et socle infra (voir [docs/plan.md](docs/plan.md)).
+- Étape 3 : squelette FastAPI + health check (voir [docs/step_3_fastapi_health_documentation.md](docs/step_3_fastapi_health_documentation.md)).
+- Étape 4 : AlertService + ContextService (voir [docs/step_4_alert_context_documentation.md](docs/step_4_alert_context_documentation.md)).
+- Étape 5 : déduplication + scoring déterministe (voir [docs/step_5_dedup_scoring_documentation.md](docs/step_5_dedup_scoring_documentation.md)).
+- Étape 6 : prompt builder + schémas JSON (voir [docs/step_6_prompt_builder_documentation.md](docs/step_6_prompt_builder_documentation.md)).
+
 ## 1. Architecture Infrastructure
 
 ### 1.1 Topologie des Machines Virtuelles
